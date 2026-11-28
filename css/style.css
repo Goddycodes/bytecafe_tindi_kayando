@@ -29,6 +29,30 @@ body {
 
 
 /* ---------- PART 5: Box model reset ---------- */
+/* Universal box-sizing reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+/* Main sections layout */
+main > section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+
+/* Card styling */
+.card {
+  background: white;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
 
 
 /* ---------- PART 4: Typography & colour (body, headings, links) ---------- */
