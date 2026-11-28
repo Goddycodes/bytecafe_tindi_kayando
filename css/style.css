@@ -127,9 +127,85 @@ a:active {
 
 
 /* ---------- PART 6: Menu table ---------- */
+/* Make the menu table fill the available width and remove double borders */
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Add space inside table cells and align text to the left */
+.menu-table th,
+.menu-table td {
+  padding: 1rem;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+/* Style the header row with dark brown background and white text */
+.menu-table thead {
+  background-color: var(--brown-dark);
+  color: white;
+}
+
+/* Add alternating colours only to body rows */
+.menu-table tbody tr:nth-child(even) {
+  background-color: #f5e8d8;
+}
+
+/* Change row colour when the mouse is over it */
+.menu-table tbody tr:hover {
+  background-color: #ffe7a3;
+}
+
+/* Make the first column bold */
+.menu-table td:first-child {
+  font-weight: bold;
+}
+
+/* Align the price column to the right */
+.menu-table th:last-child,
+.menu-table td:last-child {
+  text-align: right;
+}
+
+/* Put the caption below the table and make it italic */
+.menu-table caption {
+  caption-side: bottom;
+  font-style: italic;
+}
 
 
 /* ---------- PART 6: Lists ---------- */
+/* Remove bullets, margin and padding from navigation list */
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Use upper-case Roman numerals for event list */
+.event-list {
+  list-style-type: upper-roman;
+}
+
+/* Make event list markers brown and bold */
+.event-list li::marker {
+  color: var(--brown);
+  font-weight: bold;
+}
+
+/* Use square bullets inside feature list */
+.feature-list {
+  list-style-type: square;
+  list-style-position: inside;
+}
+
+/* Add dashed separators only between feature items */
+.feature-list li + li {
+  border-top: 1px dashed var(--brown);
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+}
 
 
 /* ---------- PART 8: Booking form (grid) ---------- */
