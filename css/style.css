@@ -394,3 +394,55 @@ a:active {
 
 /* ---------- PART 10: Responsive design ---------- */
 /* @media (max-width: 640px) { ... } */
+/* Responsive styles for smaller screens */
+@media (max-width: 640px) {
+
+  /* Remove sticky behaviour on small screens to save space */
+  .site-header {
+    position: static;
+    flex-direction: column;
+    text-align: center;
+  }
+
+
+  /* Centre navigation links and allow them to wrap */
+  .nav-list {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+
+  /* Reduce hero height on smaller screens */
+  .hero {
+    padding: 3rem 1rem;
+  }
+
+
+  /* Change booking form to a single column */
+  .booking-form {
+    grid-template-columns: 1fr;
+  }
+
+
+  /* Move labels above inputs and align them left */
+  .booking-form label {
+    grid-column: 1;
+    text-align: left;
+  }
+
+
+  /* Make inputs and buttons use the full width */
+  .booking-form input,
+  .booking-form textarea,
+  .booking-form button {
+    grid-column: 1;
+  }
+
+
+  /* Hide the Description column on small screens */
+  .menu-table th:nth-child(2),
+  .menu-table td:nth-child(2) {
+    display: none;
+  }
+
+}
