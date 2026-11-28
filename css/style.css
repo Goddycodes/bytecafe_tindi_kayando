@@ -26,6 +26,27 @@ body {
   color: var(--text);
   background-color: var(--cream);
 }
+/*--------EXTENSION CHALLENGE---------*/
+/* Dark theme: overrides the main colour variables */
+/* body.dark {
+  --brown: #d6a477;
+  --cream: #1e1e1e;
+  --gold: #e6b85c;
+  --brown-dark: #120d09;
+  --text: #f5f5f5;
+} */
+
+
+/* Automatically applies dark colours when the device uses dark mode */
+/* @media (prefers-color-scheme: dark) {
+  body:not(.light) {
+    --brown: #d6a477;
+    --cream: #1e1e1e;
+    --gold: #e6b85c;
+    --brown-dark: #120d09;
+    --text: #f5f5f5;
+  }
+} */
 
 
 /* ---------- PART 5: Box model reset ---------- */
