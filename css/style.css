@@ -7,16 +7,82 @@
    ===================================================================== */
 
 /* ---------- PART 4: Custom properties (colours, radius) ---------- */
-:root {
+
   /* e.g. --brown: #6b3e26; */
+:root {
+  --brown: #6b3e26;               /* Hex */
+  --cream: rgb(253 246 236);      /* RGB */
+  --gold: hsl(42 86% 63%);        /* HSL */
+  --brown-dark: #4a2919;
+  --text: #2d2d2d;
+  --radius: 10px;
 }
-body { background: yellow; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--cream);
+}
+
 
 /* ---------- PART 5: Box model reset ---------- */
 
 
 /* ---------- PART 4: Typography & colour (body, headings, links) ---------- */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--brown);
+}
+h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+/* Add a decorative gold line below each h2 */
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: var(--gold);
+  margin: 0.5rem auto 0;
+}
 
+/* Make images responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Style unvisited links */
+a:link {
+  color: var(--brown);
+}
+
+/* Style visited links */
+a:visited {
+  color: var(--brown-dark);
+}
+
+/* Change colour when hovering */
+a:hover {
+  color: var(--gold);
+}
+
+/* Show a clear keyboard focus indicator */
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Show feedback while the link is being clicked */
+a:active {
+  color: var(--text);
+}
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
 
