@@ -195,9 +195,15 @@ a:active {
 
 
 /* ---------- Main sections ---------- */
-
+/* Create a responsive card layout where columns adjust automatically */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
 
 /* ---------- PART 8: Cards (grid) ---------- */
+
 
 
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
@@ -286,6 +292,77 @@ a:active {
 
 
 /* ---------- PART 8: Booking form (grid) ---------- */
+/* Create a two-column form layout and style the form container */
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+/* Create a two-column form layout and style the form container */
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+/* Place labels in the first grid column */
+.booking-form label {
+  grid-column: 1 / 2;
+  text-align: right;
+  font-weight: bold;
+}
+
+
+/* Place inputs, textarea and button in the second grid column */
+.booking-form input,
+.booking-form textarea,
+.booking-form button {
+  grid-column: 2 / 3;
+}
+
+
+/* Make form controls easy to use */
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+
+/* Highlight fields when selected */
+.booking-form input:focus,
+.booking-form textarea:focus {
+  outline: 3px solid var(--gold);
+  border-color: var(--brown);
+}
+
+
+/* Give email input a different background using attribute selector */
+.booking-form input[type="email"] {
+  background-color: #fff8df;
+}
+
+
+/* Keep button aligned with other form controls */
+.booking-form button {
+  cursor: pointer;
+}
 
 
 /* ---------- Footer ---------- */
