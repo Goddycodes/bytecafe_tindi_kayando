@@ -109,6 +109,13 @@ a:active {
 }
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
+/* Keep the header visible while scrolling and place it above other content */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
 /* Arrange the logo and navigation horizontally in the header. */
 .site-header {
   display: flex;
@@ -207,6 +214,23 @@ a:active {
 
 
 /* ---------- PART 5 & 9: Card box model + badge ---------- */
+/* Create a positioning reference for the absolute badge */
+.card {
+  position: relative;
+}
+/* Position the NEW badge at the top-right corner of the card */
+.badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  transform: rotate(8deg);
+}
 
 
 /* ---------- PART 6: Menu table ---------- */
